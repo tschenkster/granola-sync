@@ -92,4 +92,4 @@ MIT — do whatever you want with it.
 
 ## Credits
 
-Built by [Thomas Schenkelberg](https://cfo-team.de). If you find a bug or improve it, PRs welcome.
+Built by [Thomas Schenkelberg](https://www.thomas-schenkelberg.de). If you find a bug or improve it, PRs welcome.
